@@ -1,0 +1,7 @@
+{
+  "antibody_id": "VRC01",
+  "heavy_fasta_id": "VRC01_GU980702.1_Homo_sapiens_isolate_VRC01_anti-HIV_immunoglobulin_heavy_chain_variable_region_mRNA_partial_cds_ImmDBID2163",
+  "light_fasta_id": "VRC01_GU980703.1_Homo_sapiens_isolate_VRC01_anti-HIV_immunoglobulin_light_chain_variable_region_mRNA_partial_cds_ImmDBID2163",
+  "heavy_seq": "QVQLVQSGGQMKKPGESMRISCRASGYEFIDCTLNWIRLAPGKRPEWMGWLKPRGGAVNYARPLQGRVTMTRDVYSDTAFLELRSLTVDDTAVYFCTRGKNCDYNWDFEHWGRGTPVIVSS",
+  "light_seq": "EIVLTQSPGTLSLSPGETAIISCRTSQYGSLAWYQQRPGQAPRLVIYSGSTRAAGIPDRFSGSRWGPDYNLTISNLESGDFGVYYCQQYEFFGQGTKVQVDIKR"
+}

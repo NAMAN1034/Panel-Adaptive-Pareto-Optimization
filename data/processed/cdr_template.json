@@ -1,0 +1,128 @@
+{
+  "antibody_id": "VRC01",
+  "heavy_fasta_id": "VRC01_GU980702.1_Homo_sapiens_isolate_VRC01_anti-HIV_immunoglobulin_heavy_chain_variable_region_mRNA_partial_cds_ImmDBID2163",
+  "light_fasta_id": "VRC01_GU980703.1_Homo_sapiens_isolate_VRC01_anti-HIV_immunoglobulin_light_chain_variable_region_mRNA_partial_cds_ImmDBID2163",
+  "heavy_seq": "QVQLVQSGGQMKKPGESMRISCRASGYEFIDCTLNWIRLAPGKRPEWMGWLKPRGGAVNYARPLQGRVTMTRDVYSDTAFLELRSLTVDDTAVYFCTRGKNCDYNWDFEHWGRGTPVIVSS",
+  "light_seq": "EIVLTQSPGTLSLSPGETAIISCRTSQYGSLAWYQQRPGQAPRLVIYSGSTRAAGIPDRFSGSRWGPDYNLTISNLESGDFGVYYCQQYEFFGQGTKVQVDIKR",
+  "cdr_seqs": {
+    "H1": "GYEFIDC",
+    "H2": "KPRGGAV",
+    "H3": "TRGKNCDYNWDFEH",
+    "L1": "RTSQYGSLAWY",
+    "L2": "STRAAGI",
+    "L3": "YEFFGQGTK"
+  },
+  "cdr_indices": {
+    "heavy": {
+      "H1": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "H2": [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ],
+      "H3": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ]
+    },
+    "light": {
+      "L1": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "L2": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "L3": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ]
+    }
+  },
+  "cdr_positions_1idx": {
+    "heavy": {
+      "H1": [
+        26,
+        32
+      ],
+      "H2": [
+        52,
+        58
+      ],
+      "H3": [
+        97,
+        110
+      ]
+    },
+    "light": {
+      "L1": [
+        24,
+        34
+      ],
+      "L2": [
+        50,
+        56
+      ],
+      "L3": [
+        89,
+        97
+      ]
+    }
+  },
+  "n_var": 55,
+  "scheme": "chothia_hardcoded_vrc01",
+  "cdr_lengths": {
+    "H1": 7,
+    "H2": 7,
+    "H3": 14,
+    "L1": 11,
+    "L2": 7,
+    "L3": 9
+  }
+}
