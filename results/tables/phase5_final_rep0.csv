@@ -1,0 +1,2 @@
+condition,seed,n_initial_panel,n_additions,final_panel_size,final_panel,final_hv_train,final_potency_train,final_breadth_train,final_pareto_size,hv_heldout,heldout_potency_best,heldout_breadth_best,heldout_breadth_fraction,n_heldout_viruses,total_oracle_pairs,total_embed_calls
+experimental,0,5,4,9,1HD9K_D0_070816_C3_S35|VB52_J9|GX8C_31|BJOX027000_02_1|92RW008|panel_rep0_iter0|panel_rep0_iter1|panel_rep0_iter2|panel_rep0_iter3,7.634096259507082,9.329159735980614,9.198368459033967,2,6.956098194468183,9.2457957498128,9.033363304587542,1.0,536,29459,7395

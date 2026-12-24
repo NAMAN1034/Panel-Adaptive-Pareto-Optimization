@@ -47,6 +47,8 @@ class SurrogateOracle:
         self._novel_heavy = {}
         self._novel_light = {}
         self._novel_virus = {}
+        self._n_predict_pairs = 0
+        self._n_embed_calls = 0
 
     # ;azy loader
     def _load_esm(self):
@@ -72,6 +74,7 @@ class SurrogateOracle:
         if not seqs:
             return []
         self._load_esm()
+        self._n_embed_calls += len(seqs)
         MAX_LEN = 1022
         sanitized = [self._sanitize(s)[:MAX_LEN - 2] for s in seqs]
         lens = [len(s) for s in sanitized]
@@ -166,6 +169,7 @@ class SurrogateOracle:
     def _predict_cross(self, ab_feats, vir_feats):
         """build the (n_abs * n_vir, 3840) feature matrix and predict."""
         n_abs, n_vir = len(ab_feats), len(vir_feats)
+        self._n_predict_pairs += n_abs * n_vir
         X = np.empty((n_abs * n_vir, 3840), dtype=np.float32)
         idx = 0
         for i in range(n_abs):
