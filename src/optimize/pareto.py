@@ -13,10 +13,7 @@ import numpy as np
 from pymoo.indicators.hv import HV
 from pymoo.util.nds.non_dominated_sorting import NonDominatedSorting
 from src.optimize.template import decode_to_chains
-
-# fixed reference point for hypervolume.
-# pymoo HV expects MINIMIZATION objective space, ref point must be WORSE
-REF_POINT = np.array([-6.5, -6.5])
+from src.config import BREADTH_PIC50_THRESHOLD, REF_POINT
 
 TRAINING_PIC50_MIN = 7.176
 TRAINING_PIC50_MAX = 13.176
@@ -94,7 +91,7 @@ def evaluate_pareto_on_virus_set(X_pareto, template, virus_ids, oracle,
 
 
 def heldout_breadth_fraction(X_pareto, template, virus_ids, oracle,
-                              threshold=6.0):
+                              threshold=BREADTH_PIC50_THRESHOLD):
     X_arr = np.atleast_2d(X_pareto)
     if len(X_arr) == 0:
         return 0.0

@@ -21,6 +21,7 @@ from pymoo.optimize import minimize
 
 from src.optimize.template import load_template
 from src.optimize.problem import PanelAdaptiveProblem
+from src.config import BREADTH_PIC50_THRESHOLD
 from src.optimize.pareto import (
     extract_pareto_front, hypervolume, summarize_pareto,
     evaluate_pareto_on_virus_set, heldout_breadth_fraction,
@@ -150,8 +151,12 @@ def test_real_nsga2():
     hv_ho = hypervolume(F_ho)
     print(f"\n  held-out HV: {hv_ho:.4f}")
 
-    bf = heldout_breadth_fraction(X_pareto, template, test_v, oracle, threshold=6.0)
-    print(f"  held-out breadth fraction (pIC50 > 6.0): {bf:.3f}")
+    bf = heldout_breadth_fraction(X_pareto, template, test_v, oracle, threshold=BREADTH_PIC50_THRESHOLD)
+    for thresh in [8.0, 8.5, 9.0, 9.2, 9.5, 10.0]:
+        bf_t = heldout_breadth_fraction(X_pareto, template, test_v, oracle,
+                                     threshold=thresh)
+    print(f"  breadth fraction (pIC50 > {thresh}): {bf_t:.3f}")
+    print(f"  held-out breadth fraction (pIC50 > {BREADTH_PIC50_THRESHOLD}): {bf:.3f}")
 
     assert 0.0 <= bf <= 1.0, f"breadth fraction out of range: {bf}"
 

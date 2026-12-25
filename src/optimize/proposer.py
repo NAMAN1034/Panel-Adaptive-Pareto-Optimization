@@ -286,7 +286,7 @@ class MutationProposer:
         for vid in panel_virus_ids:
             all_single.extend(self.propose_single_point(vid))
             all_salt.extend(self.propose_saltation_pwm(vid, n_candidates=half))
-            all_salt.extend(self.propose_saltation_dms(vid, n_candidates=half))
+            # all_salt.extend(self.propose_saltation_dms(vid, n_candidates=half))
         print(f"\npropose_all: {len(all_single)} single-point + "
               f"{len(all_salt)} saltation = {len(all_single) + len(all_salt)} total")
         return all_single, all_salt
