@@ -5,7 +5,6 @@ all the constants live here so i only change them in one place.
 import numpy as np
 
 # breadth threshold for held out evaluation
-# pic50 8.0 is roughly ic50 1.5 ug/ml, which is the number i actually meant
 BREADTH_PIC50_THRESHOLD = 9.03
 
 # reference point for hypervolume
