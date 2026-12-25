@@ -49,6 +49,8 @@ class SurrogateOracle:
         self._novel_virus = {}
         self._n_predict_pairs = 0
         self._n_embed_calls = 0
+        self.n_pairs_predicted = 0
+        self.n_seqs_embedded = 0
 
     # ;azy loader
     def _load_esm(self):
@@ -73,6 +75,7 @@ class SurrogateOracle:
     def _embed_batch(self, seqs, batch_size=None):
         if not seqs:
             return []
+        self.n_seqs_embedded += len(seqs)
         self._load_esm()
         self._n_embed_calls += len(seqs)
         MAX_LEN = 1022
@@ -164,6 +167,7 @@ class SurrogateOracle:
 
     def _predict_from_features(self, X):
         preds = np.stack([m.predict(X) for m in self.models], axis=0)  # (n_models, n)
+        self.n_pairs_predicted += len(X)
         return preds.mean(axis=0), preds.std(axis=0)
 
     def _predict_cross(self, ab_feats, vir_feats):
