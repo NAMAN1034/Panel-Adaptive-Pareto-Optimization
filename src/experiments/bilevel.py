@@ -8,6 +8,8 @@ import sys
 import time
 import json
 from pathlib import Path
+
+from torch import seed
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 import numpy as np
@@ -170,7 +172,7 @@ def main():
             "picked_seed": picked_seed,            
         })
         # save every iteration so a crash doesnt lose everything
-        save_dir = Path("results/phase5_runs") / f"{condition}_rep{seed}"
+        save_dir = Path("results/phase6_runs") / f"{condition}_rep{seed}"
         save_dir.mkdir(parents=True, exist_ok=True)
         pd.DataFrame(iteration_rows).to_csv(
             save_dir / "iterations.csv", index=False
@@ -204,7 +206,7 @@ def main():
     for k_, v_ in ho_breadth.items():
         print(f"  {k_}: {v_:.3f}")
 
-    out_dir = Path("results/phase5_runs") / f"{condition}_rep{seed}"
+    out_dir = Path("results/phase6_runs") / f"{condition}_rep{seed}"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     pd.DataFrame(iteration_rows).to_csv(out_dir / "iterations.csv", index=False)
