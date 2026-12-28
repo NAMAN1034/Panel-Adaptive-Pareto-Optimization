@@ -1,0 +1,126 @@
+{
+  "ablation": "ensemble_1",
+  "seed": 1,
+  "config": {
+    "use_saltation": true,
+    "lambda_": 0.1,
+    "alpha_train": 0.2,
+    "n_models": 1
+  },
+  "heldout_alpha": 0.2,
+  "final_panel": [
+    "1HB1_D0_012016_C7_S6",
+    "ZM233_6",
+    "CNE8",
+    "CH181_12",
+    "9004SS_A3_4",
+    "panel_rep1_iter0",
+    "panel_rep1_iter1",
+    "panel_rep1_iter2",
+    "panel_rep1_iter3",
+    "panel_rep1_iter4",
+    "panel_rep1_iter5",
+    "panel_rep1_iter6",
+    "panel_rep1_iter7",
+    "panel_rep1_iter8",
+    "panel_rep1_iter9",
+    "panel_rep1_iter10",
+    "panel_rep1_iter11",
+    "panel_rep1_iter12",
+    "panel_rep1_iter13",
+    "panel_rep1_iter14"
+  ],
+  "final_panel_meta": {
+    "1HB1_D0_012016_C7_S6": {
+      "seed": "1HB1_D0_012016_C7_S6",
+      "n_mut_from_seed": 0
+    },
+    "ZM233_6": {
+      "seed": "ZM233_6",
+      "n_mut_from_seed": 0
+    },
+    "CNE8": {
+      "seed": "CNE8",
+      "n_mut_from_seed": 0
+    },
+    "CH181_12": {
+      "seed": "CH181_12",
+      "n_mut_from_seed": 0
+    },
+    "9004SS_A3_4": {
+      "seed": "9004SS_A3_4",
+      "n_mut_from_seed": 0
+    },
+    "panel_rep1_iter0": {
+      "seed": "ZM233_6",
+      "n_mut_from_seed": 5
+    },
+    "panel_rep1_iter1": {
+      "seed": "ZM233_6",
+      "n_mut_from_seed": 6
+    },
+    "panel_rep1_iter2": {
+      "seed": "CNE8",
+      "n_mut_from_seed": 1
+    },
+    "panel_rep1_iter3": {
+      "seed": "CNE8",
+      "n_mut_from_seed": 1
+    },
+    "panel_rep1_iter4": {
+      "seed": "CNE8",
+      "n_mut_from_seed": 7
+    },
+    "panel_rep1_iter5": {
+      "seed": "ZM233_6",
+      "n_mut_from_seed": 14
+    },
+    "panel_rep1_iter6": {
+      "seed": "CNE8",
+      "n_mut_from_seed": 14
+    },
+    "panel_rep1_iter7": {
+      "seed": "ZM233_6",
+      "n_mut_from_seed": 7
+    },
+    "panel_rep1_iter8": {
+      "seed": "CNE8",
+      "n_mut_from_seed": 1
+    },
+    "panel_rep1_iter9": {
+      "seed": "CNE8",
+      "n_mut_from_seed": 10
+    },
+    "panel_rep1_iter10": {
+      "seed": "9004SS_A3_4",
+      "n_mut_from_seed": 6
+    },
+    "panel_rep1_iter11": {
+      "seed": "9004SS_A3_4",
+      "n_mut_from_seed": 6
+    },
+    "panel_rep1_iter12": {
+      "seed": "1HB1_D0_012016_C7_S6",
+      "n_mut_from_seed": 1
+    },
+    "panel_rep1_iter13": {
+      "seed": "CH181_12",
+      "n_mut_from_seed": 8
+    },
+    "panel_rep1_iter14": {
+      "seed": "ZM233_6",
+      "n_mut_from_seed": 9
+    }
+  },
+  "n_pareto": 2,
+  "heldout_hv": 17.21718221889063,
+  "heldout_cvar": 9.058843774630157,
+  "heldout_mean": 9.249416931114235,
+  "heldout_breadth": {
+    "breadth_9.03": 0.9439094361455195,
+    "breadth_9.2": 0.6666574129013835,
+    "breadth_9.4": 0.15014764196609776
+  },
+  "oracle_pairs_total": 160007,
+  "embed_calls_total": 24242
+}
