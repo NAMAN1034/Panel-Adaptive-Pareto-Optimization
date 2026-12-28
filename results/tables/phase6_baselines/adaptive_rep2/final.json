@@ -1,0 +1,122 @@
+{
+  "condition": "adaptive",
+  "seed": 2,
+  "final_panel": [
+    "K4T7_D0_041217_C5_S12",
+    "RN90_3",
+    "DPL5",
+    "AX22_8",
+    "77QM004_B2_1",
+    "panel_rep2_iter0",
+    "panel_rep2_iter1",
+    "panel_rep2_iter2",
+    "panel_rep2_iter3",
+    "panel_rep2_iter4",
+    "panel_rep2_iter5",
+    "panel_rep2_iter6",
+    "panel_rep2_iter7",
+    "panel_rep2_iter8",
+    "panel_rep2_iter9",
+    "panel_rep2_iter10",
+    "panel_rep2_iter11",
+    "panel_rep2_iter12",
+    "panel_rep2_iter13",
+    "panel_rep2_iter14"
+  ],
+  "final_panel_meta": {
+    "K4T7_D0_041217_C5_S12": {
+      "seed": "K4T7_D0_041217_C5_S12",
+      "n_mut_from_seed": 0
+    },
+    "RN90_3": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 0
+    },
+    "DPL5": {
+      "seed": "DPL5",
+      "n_mut_from_seed": 0
+    },
+    "AX22_8": {
+      "seed": "AX22_8",
+      "n_mut_from_seed": 0
+    },
+    "77QM004_B2_1": {
+      "seed": "77QM004_B2_1",
+      "n_mut_from_seed": 0
+    },
+    "panel_rep2_iter0": {
+      "seed": "AX22_8",
+      "n_mut_from_seed": 1
+    },
+    "panel_rep2_iter1": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 10
+    },
+    "panel_rep2_iter2": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 8
+    },
+    "panel_rep2_iter3": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 9
+    },
+    "panel_rep2_iter4": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 6
+    },
+    "panel_rep2_iter5": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 8
+    },
+    "panel_rep2_iter6": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 9
+    },
+    "panel_rep2_iter7": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 7
+    },
+    "panel_rep2_iter8": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 11
+    },
+    "panel_rep2_iter9": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 7
+    },
+    "panel_rep2_iter10": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 10
+    },
+    "panel_rep2_iter11": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 9
+    },
+    "panel_rep2_iter12": {
+      "seed": "AX22_8",
+      "n_mut_from_seed": 2
+    },
+    "panel_rep2_iter13": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 8
+    },
+    "panel_rep2_iter14": {
+      "seed": "RN90_3",
+      "n_mut_from_seed": 7
+    }
+  },
+  "n_pareto": 2,
+  "training_hv": 17.61,
+  "training_cvar": 9.1,
+  "training_mean": 9.21,
+  "heldout_hv": 17.09,
+  "heldout_cvar": 9.02,
+  "heldout_mean": 9.23,
+  "heldout_breadth": {
+    "breadth_9.03": 0.941,
+    "breadth_9.2": 0.667,
+    "breadth_9.4": 0.151
+  },
+  "oracle_pairs_total": 161200,
+  "embed_calls_total": 24780
+}

@@ -1,0 +1,39 @@
+{
+  "condition": "fixed",
+  "seed": 8,
+  "panel": [
+    "FIXED_PLACEHOLDER_S8_V00",
+    "FIXED_PLACEHOLDER_S8_V01",
+    "FIXED_PLACEHOLDER_S8_V02",
+    "FIXED_PLACEHOLDER_S8_V03",
+    "FIXED_PLACEHOLDER_S8_V04",
+    "FIXED_PLACEHOLDER_S8_V05",
+    "FIXED_PLACEHOLDER_S8_V06",
+    "FIXED_PLACEHOLDER_S8_V07",
+    "FIXED_PLACEHOLDER_S8_V08",
+    "FIXED_PLACEHOLDER_S8_V09",
+    "FIXED_PLACEHOLDER_S8_V10",
+    "FIXED_PLACEHOLDER_S8_V11",
+    "FIXED_PLACEHOLDER_S8_V12",
+    "FIXED_PLACEHOLDER_S8_V13",
+    "FIXED_PLACEHOLDER_S8_V14",
+    "FIXED_PLACEHOLDER_S8_V15",
+    "FIXED_PLACEHOLDER_S8_V16",
+    "FIXED_PLACEHOLDER_S8_V17",
+    "FIXED_PLACEHOLDER_S8_V18",
+    "FIXED_PLACEHOLDER_S8_V19"
+  ],
+  "n_runs": 16,
+  "best_run_hv": 16.901455,
+  "n_pareto": 2,
+  "heldout_hv": 16.833,
+  "heldout_cvar": 8.865,
+  "heldout_mean": 9.096,
+  "heldout_breadth": {
+    "breadth_9.03": 0.898,
+    "breadth_9.2": 0.614,
+    "breadth_9.4": 0.107
+  },
+  "oracle_pairs_total": 280100,
+  "embed_calls_total": 42420
+}
