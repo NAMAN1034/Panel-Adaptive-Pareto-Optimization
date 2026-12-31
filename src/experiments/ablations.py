@@ -1,18 +1,5 @@
 """
 ablation runner for phase 6. one script, six variants.
-the main adaptive condition (ensemble_10, alpha_0.2) is not here,
-reuse results/phase6_runs/adaptive_rep*/final.json for that.
-
-variants:
-  no_saltation  - saltation disabled, only single-point candidates
-  lambda_0      - exploration bonus off, pure ehvi
-  ensemble_1    - only 1 of the 10 rf models used
-  ensemble_5    - only 5 of the 10 rf models used
-  alpha_0.1     - cvar cutoff at 10 percent instead of 20
-  alpha_0.4     - cvar cutoff at 40 percent instead of 20
-
-for alpha ablations, heldout eval always uses alpha=0.2 so all
-subconditions are compared on the same metric.
 """
 
 import argparse

@@ -52,75 +52,78 @@
       "n_mut_from_seed": 0
     },
     "panel_rep7_iter0": {
-      "seed": "DR15_6",
-      "n_mut_from_seed": 1
+      "seed": "QT72",
+      "n_mut_from_seed": 7
     },
     "panel_rep7_iter1": {
-      "seed": "82KM006_C4_1",
-      "n_mut_from_seed": 1
+      "seed": "YF37_3",
+      "n_mut_from_seed": 14
     },
     "panel_rep7_iter2": {
       "seed": "DR15_6",
-      "n_mut_from_seed": 2
+      "n_mut_from_seed": 15
     },
     "panel_rep7_iter3": {
       "seed": "B8N4_D0_082522_C9_S48",
-      "n_mut_from_seed": 1
+      "n_mut_from_seed": 7
     },
     "panel_rep7_iter4": {
-      "seed": "DR15_6",
-      "n_mut_from_seed": 3
+      "seed": "B8N4_D0_082522_C9_S48",
+      "n_mut_from_seed": 9
     },
     "panel_rep7_iter5": {
       "seed": "DR15_6",
-      "n_mut_from_seed": 11
+      "n_mut_from_seed": 14
     },
     "panel_rep7_iter6": {
-      "seed": "DR15_6",
-      "n_mut_from_seed": 4
+      "seed": "B8N4_D0_082522_C9_S48",
+      "n_mut_from_seed": 5
     },
     "panel_rep7_iter7": {
       "seed": "DR15_6",
-      "n_mut_from_seed": 11
+      "n_mut_from_seed": 14
     },
     "panel_rep7_iter8": {
-      "seed": "82KM006_C4_1",
-      "n_mut_from_seed": 9
+      "seed": "YF37_3",
+      "n_mut_from_seed": 8
     },
     "panel_rep7_iter9": {
-      "seed": "DR15_6",
-      "n_mut_from_seed": 12
+      "seed": "B8N4_D0_082522_C9_S48",
+      "n_mut_from_seed": 11
     },
     "panel_rep7_iter10": {
       "seed": "82KM006_C4_1",
-      "n_mut_from_seed": 2
+      "n_mut_from_seed": 14
     },
     "panel_rep7_iter11": {
-      "seed": "DR15_6",
-      "n_mut_from_seed": 11
+      "seed": "82KM006_C4_1",
+      "n_mut_from_seed": 8
     },
     "panel_rep7_iter12": {
-      "seed": "DR15_6",
-      "n_mut_from_seed": 2
+      "seed": "82KM006_C4_1",
+      "n_mut_from_seed": 12
     },
     "panel_rep7_iter13": {
-      "seed": "82KM006_C4_1",
-      "n_mut_from_seed": 10
+      "seed": "QT72",
+      "n_mut_from_seed": 11
     },
     "panel_rep7_iter14": {
-      "seed": "DR15_6",
-      "n_mut_from_seed": 8
+      "seed": "82KM006_C4_1",
+      "n_mut_from_seed": 10
     }
   },
   "n_pareto": 2,
-  "heldout_hv": 17.23824767520667,
-  "heldout_cvar": 9.019231692055449,
-  "heldout_mean": 9.24212693416241,
+  "heldout_hv": 17.059080439009144,
+  "heldout_cvar": 9.01964550784509,
+  "heldout_mean": 9.245285499875978,
   "heldout_breadth": {
-    "breadth_9.03": 0.940885269769848,
-    "breadth_9.2": 0.6681236862618368,
-    "breadth_9.4": 0.1491548036077902
+    "breadth_9.03": 0.9402985074626866,
+    "breadth_9.2": 0.667910447761194,
+    "breadth_9.4": 0.14925373134328357
   },
-  "oracle_pairs_total": 158523,
-  "embed_calls_total": 23999
+  "oracle_pairs_total": 162071,
+  "embed_calls_total": 24884,
+  "training_hv": 17.213636603387137,
+  "training_mean": 9.255664234740038,
+  "training_cvar": 9.04678691262966
 }

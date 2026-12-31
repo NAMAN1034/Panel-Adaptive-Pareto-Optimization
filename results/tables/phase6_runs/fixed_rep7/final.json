@@ -24,16 +24,16 @@
     "FIXED_PLACEHOLDER_S7_V19"
   ],
   "n_runs": 16,
-  "best_run_hv": 16.860118,
+  "best_run_hv": 15.000547873404953,
   "n_pareto": 2,
-  "heldout_hv": 16.797,
+  "heldout_hv": 15.717705516906133,
   "heldout_cvar": 8.849,
-  "heldout_mean": 9.08,
+  "heldout_mean": 9.084642893678867,
   "heldout_breadth": {
-    "breadth_9.03": 0.889,
-    "breadth_9.2": 0.594,
-    "breadth_9.4": 0.095
+    "breadth_9.03": 0.8899253731343284,
+    "breadth_9.2": 0.5932835820895522,
+    "breadth_9.4": 0.09514925373134328
   },
-  "oracle_pairs_total": 274500,
-  "embed_calls_total": 41590
+  "oracle_pairs_total": 153701,
+  "embed_calls_total": 23600
 }

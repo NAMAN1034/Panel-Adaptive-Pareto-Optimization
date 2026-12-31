@@ -113,14 +113,17 @@
     }
   },
   "n_pareto": 2,
-  "heldout_hv": 17.228089538542424,
+  "heldout_hv": 16.934041975818303,
   "heldout_cvar": 9.007544863285347,
   "heldout_mean": 9.225540213150836,
   "heldout_breadth": {
-    "breadth_9.03": 0.9385432243108641,
-    "breadth_9.2": 0.6599949841486509,
-    "breadth_9.4": 0.14949569091591566
+    "breadth_9.03": 0.9384328358208955,
+    "breadth_9.2": 0.6604477611940298,
+    "breadth_9.4": 0.14925373134328357
   },
-  "oracle_pairs_total": 162434,
-  "embed_calls_total": 25907
+  "oracle_pairs_total": 160391,
+  "embed_calls_total": 24627,
+  "training_hv": 17.216760651142057,
+  "training_mean": 9.225073057352299,
+  "training_cvar": 9.074904952069259
 }
